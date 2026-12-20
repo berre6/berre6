@@ -1,35 +1,66 @@
-# Hi, I'm Berre 👋
+# Hi, I'm Berre Yılmaz 👋
 
-🎓 Computer Engineering Student
-💻 Interested in Software Development, Backend & Artificial Intelligence
+🎓 Computer Engineering Student at Tekirdağ Namık Kemal University  
+💻 Interested in Backend Development, Artificial Intelligence, and Machine Learning  
+🔐 Exploring Cybersecurity, Network Analysis, and Defensive Security
 
-I'm currently focused on improving my software development skills and building practical projects while exploring different areas of AI and machine learning.
+## About Me
 
-### 🛠️ Technologies
+I'm a Computer Engineering student interested in building practical software solutions and exploring the intersection of backend systems, artificial intelligence, and data-driven applications.
 
-* **Languages:** Python, C, C#, Java, JavaScript
-* **Web:** HTML, CSS
-* **Database:** SQL
-* **Currently learning:** Python, SQL, Backend Development & Machine Learning
+Currently, I'm working on healthcare machine learning research, synthetic dataset engineering, and full-stack application development. I'm also building my foundational knowledge in cybersecurity and network analysis.
 
-### 🚀 What I'm working on
+## Technical Skills
 
-* Strengthening my software engineering fundamentals
-* Building practical projects with Python
-* Learning backend development and APIs
-* Exploring data science, machine learning and AI
+**Programming Languages**
+- Python, JavaScript, C, C#, Java
 
-### 🎯 Goals
+**Backend & Web Development**
+- FastAPI, Express.js, React
+- REST APIs, SQLAlchemy, Sequelize
 
-* Build real-world software projects
-* Develop strong backend and AI skills
-* Gain professional experience through internships
-* Continuously learn and improve as a software engineer
+**Databases**
+- MySQL, PostgreSQL, SQL
 
-### 📫 Connect with me
+**AI & Data Science**
+- NumPy, Pandas, scikit-learn
+- Machine Learning, Data Preprocessing
+- Exploratory Data Analysis, SHAP
+- Biomedical Signal Analysis
 
-[LinkedIn](https://www.linkedin.com/in/berrey%C4%B1lmaz063/)
+**Testing & Tools**
+- Git, GitHub, Pytest
 
-  
+**Cybersecurity Fundamentals**
+- Networking Fundamentals
+- Linux and Windows Fundamentals
+- Basic Network Traffic Analysis with Wireshark
 
+## Featured Projects
 
+### Flowstate
+A full-stack task management application built with FastAPI and React, featuring JWT authentication, password hashing, database integration, and API testing.
+
+### HealthRiskAI *(In Progress)*
+A healthcare machine learning research project focused on emergency department triage data, data quality assessment, temporal dataset splitting, and model evaluation.
+
+### ITSM Assistant *(In Development)*
+A project focused on synthetic ITSM data engineering, scenario modeling, evidence traceability, and structured knowledge representation.
+
+### ECG Arrhythmia Analysis
+An ECG signal analysis project using the MIT-BIH Arrhythmia Database, featuring R-peak detection, HRV feature extraction, and machine learning classification.
+
+### SETRA *(In Progress)*
+A full-stack fitness and workout tracking application developed with React, Express.js, MySQL, and Sequelize.
+
+## Currently Learning
+
+- Backend architecture and API development
+- Machine Learning and healthcare data analysis
+- Cybersecurity fundamentals and network analysis
+- Software testing and engineering practices
+
+## Connect with Me
+
+- GitHub: [@berre6](https://github.com/berre6)
+- LinkedIn: [Berre Yılmaz](https://www.linkedin.com/in/berrey%C4%B1lmaz063/)
