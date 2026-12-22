@@ -50,7 +50,7 @@ A project focused on synthetic ITSM data engineering, scenario modeling, evidenc
 ### ECG Arrhythmia Analysis
 An ECG signal analysis project using the MIT-BIH Arrhythmia Database, featuring R-peak detection, HRV feature extraction, and machine learning classification.
 
-### SETRA *(In Progress)*
+### SETRA 
 A full-stack fitness and workout tracking application developed with React, Express.js, MySQL, and Sequelize.
 
 ## Currently Learning
